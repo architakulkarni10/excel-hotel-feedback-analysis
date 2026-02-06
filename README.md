@@ -258,7 +258,7 @@ excel-hotel-feedback-analysis/
 **Archita Kulkarni**
 
 - GitHub: [@architakulkarni10](https://github.com/architakulkarni10)
-- LinkedIn: [linkedin.com/in/architakulkarni10](https://linkedin.com/in/architakulkarni10)
+- LinkedIn: https://www.linkedin.com/in/archita-kulkarni/
 
 ---
 
